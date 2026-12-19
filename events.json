@@ -1,0 +1,8 @@
+{
+  "checked": "2026-12-19",
+  "source": "https://adbadog.com/calendar/",
+  "note": "Only events listed on ADBA's calendar. Updated weekly.",
+  "events": [
+    {"id": "adba-tdh-2026-12", "date": "2026-12-18", "endDate": "2026-12-19", "title": "Top Dogs of Houston", "kind": "Weight pull", "location": "Houston, Texas"}
+  ]
+}
